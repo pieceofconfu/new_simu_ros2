@@ -25,8 +25,8 @@ ament_target_dependencies(camera_node
   std_msgs
 )
 
-install(PROGRAMS
-  ros2_ws/src/camera-turret/scripts/camera_overlay.py  # Python scriptinizin yolu
+install(
+  PROGRAMS scripts/camera_overlay.py  
   DESTINATION lib/${PROJECT_NAME}
 )
 

@@ -10,9 +10,9 @@ class MoveObject(Node):
     def move_to_position(self, x, y, z):
         object_state = ModelState()
         object_state.model_name = "big_ball_blue"
-        object_state.pose.position.x = x
-        object_state.pose.position.y = y
-        object_state.pose.position.z = z
+        object_state.pose.position.x = float(x)
+        object_state.pose.position.y = float(y)
+        object_state.pose.position.z = float(z)
         object_state.pose.orientation.w = 1.0
         object_state.twist.linear.x = 0.0
         object_state.twist.linear.y = 0.0

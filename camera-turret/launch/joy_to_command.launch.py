@@ -44,11 +44,11 @@ def generate_launch_description():
             arguments=['-file', urdf_file_path, '-entity', 'camera_turret']
         ),
 
-        # # Crosshair Overlay Python scriptini çalıştır (ROS2 node olarak)
-        # Node(
-        #     package='camera-turret',  # Python scriptinin bulunduğu paket
-        #     executable='camera_overlay',  # Python scriptinin çalıştırılacak executable ismi
-        #     name='camera_overlay_node',
-        #     output='screen'
-        # ),
+        # Crosshair Overlay Python scriptini çalıştır (ROS2 node olarak)
+        Node(
+            package='camera-turret',  # Python scriptinin bulunduğu paket
+            executable='camera_overlay.py',  # Python scriptinin çalıştırılacak executable ismi
+            name='camera_overlay_node',
+            output='screen'
+        ),
     ])
