@@ -1,5 +1,7 @@
 <sdf version='1.7'>
   <world name='default'>
+  <plugin name="gazebo_ros_factory" filename="libgazebo_ros_factory.so"/>
+  <plugin name="gazebo_ros_state" filename="libgazebo_ros_state.so"/>
    <physics type="dart">
     <gravity>0 0 -9.8</gravity>
     <max_step_size>0.001</max_step_size>
