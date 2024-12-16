@@ -38,7 +38,7 @@ private:
 
 int main(int argc, char **argv)
 {
-    system("ros2 launch gazebo_ros gazebo.launch.py world_name:=/home/erim/ros2_ws/src/camera-turret/worlds/new_simu.world");
+    system("ros2 launch gazebo_ros gazebo.launch.py");
     // ROS 2'yi başlatıyoruz
     rclcpp::init(argc, argv);
 

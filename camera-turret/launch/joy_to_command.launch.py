@@ -8,7 +8,7 @@ def generate_launch_description():
     gazebo_world_file = '/home/erim/ros2_ws/src/worlds/new_simu.world'  # Gazebo dünyası
 
     return LaunchDescription([
-        # # Gazebo'yu başlat
+        # Gazebo'yu başlat
         # Node(
         #     package='gazebo_ros',
         #     executable='gzserver',
@@ -16,6 +16,7 @@ def generate_launch_description():
         #     output='screen',
         #     arguments=[gazebo_world_file]
         # ),
+        
         # Camera Node
         Node(
             package='camera-turret',
