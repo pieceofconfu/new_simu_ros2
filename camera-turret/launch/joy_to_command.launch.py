@@ -51,4 +51,12 @@ def generate_launch_description():
             name='camera_overlay_node',
             output='screen'
         ),
+        
+        # hareket Python scriptini çalıştır (ROS2 node olarak)
+        Node(
+            package='camera-turret',  # Python scriptinin bulunduğu paket
+            executable='joy_to_command_ros2.py',  # Python scriptinin çalıştırılacak executable ismi
+            name='joy_to_command_ros2_node',
+            output='screen'
+        ),
     ])

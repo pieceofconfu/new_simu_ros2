@@ -26,6 +26,11 @@ ament_target_dependencies(camera_node
 )
 
 install(
+  PROGRAMS scripts/joy_to_command_ros2.py  
+  DESTINATION lib/${PROJECT_NAME}
+)
+
+install(
   PROGRAMS scripts/camera_overlay.py  
   DESTINATION lib/${PROJECT_NAME}
 )
