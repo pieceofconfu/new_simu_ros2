@@ -38,7 +38,8 @@ private:
 
 int main(int argc, char **argv)
 {
-    system("ros2 launch gazebo_ros gazebo.launch.py");
+    // system("ros2 launch gazebo_ros gazebo.launch.py");
+    // system("source /opt/ros/humble/setup.bash && source /home/erim/ros2_ws/install/setup.bash && ros2 launch gazebo_ros gazebo.launch.py world_name:=/home/erim/ros2_ws/src/worlds/new_simu.world");
     // ROS 2'yi başlatıyoruz
     rclcpp::init(argc, argv);
 
