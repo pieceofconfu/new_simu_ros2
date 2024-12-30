@@ -1,7 +1,6 @@
 # new_simu_ros2
 
-I am stll trying to fix it
-still   
+I am stll trying to fix it  
 dea models are important
 thinking to make system in ros1
 
